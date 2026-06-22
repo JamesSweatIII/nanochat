@@ -1,0 +1,133 @@
+2026-06-17 15:09:23,621 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-06-17 15:09:23,622 - nanochat.common - [33m[1mWARNING[0m - Peak flops undefined for: NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb, MFU will show as 0%
+2026-06-17 15:09:23,622 - nanochat.checkpoint_manager - [32m[1mINFO[0m - No model tag provided, guessing model tag: d6
+2026-06-17 15:09:23,623 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /sfs/weka/scratch/jes9hd/lab03/nanochat-data/base_checkpoints/d6 with step 2000
+2026-06-17 15:09:23,769 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 2048, 'vocab_size': 8192, 'n_layer': 6, 'n_head': 3, 'n_kv_head': 3, 'n_embd': 384, 'window_pattern': 'SSSL'}
+2026-06-17 15:09:24,733 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading optimizer state from /sfs/weka/scratch/jes9hd/lab03/nanochat-data/base_checkpoints/d6/optim_002000_rank0.pt
+Autodetected device type: cuda
+COMPUTE_DTYPE: torch.bfloat16 (auto-detected: CUDA SM 120 (bf16 supported))
+GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition MIG 1g.24gb | Peak FLOPS (BF16): inf
+WARNING: Flash Attention 3 not available, using PyTorch SDPA fallback. Training will be less efficient.
+Inherited max_seq_len=2048 from pretrained checkpoint
+Inherited device_batch_size=8 from pretrained checkpoint
+Inherited total_batch_size=262144 from pretrained checkpoint
+Inherited embedding_lr=0.3 from pretrained checkpoint
+Inherited unembedding_lr=0.008 from pretrained checkpoint
+Inherited matrix_lr=0.02 from pretrained checkpoint
+Tokens / micro-batch / rank: 8 x 2048 = 16,384
+Tokens / micro-batch: 16,384
+Total batch size 262,144 => gradient accumulation steps: 16
+Scaling the LR for the AdamW parameters ∝1/√(384/768) = 1.414214
+Loaded optimizer state from pretrained checkpoint (momentum buffers only, LRs reset)
+Generating train split:   0%|          | 0/460341 [00:00<?, ? examples/s]Generating train split:   4%|▍         | 18000/460341 [00:00<00:02, 169429.94 examples/s]Generating train split:   9%|▉         | 41000/460341 [00:00<00:02, 197031.08 examples/s]Generating train split:  14%|█▍        | 64000/460341 [00:00<00:01, 203293.52 examples/s]Generating train split:  19%|█▉        | 87000/460341 [00:00<00:01, 208961.14 examples/s]Generating train split:  24%|██▍       | 111000/460341 [00:00<00:01, 216075.79 examples/s]Generating train split:  32%|███▏      | 145086/460341 [00:00<00:01, 211234.25 examples/s]Generating train split:  37%|███▋      | 169086/460341 [00:00<00:01, 214173.73 examples/s]Generating train split:  42%|████▏     | 192086/460341 [00:00<00:01, 216242.38 examples/s]Generating train split:  49%|████▉     | 225086/460341 [00:01<00:01, 209493.67 examples/s]Generating train split:  56%|█████▌    | 258171/460341 [00:01<00:00, 207363.63 examples/s]Generating train split:  61%|██████    | 281171/460341 [00:01<00:00, 211618.53 examples/s]Generating train split:  66%|██████▌   | 304171/460341 [00:01<00:00, 213144.99 examples/s]Generating train split:  71%|███████   | 327171/460341 [00:01<00:00, 216311.84 examples/s]Generating train split:  78%|███████▊  | 359256/460341 [00:01<00:00, 213248.45 examples/s]Generating train split:  83%|████████▎ | 381256/460341 [00:01<00:00, 214261.00 examples/s]Generating train split:  88%|████████▊ | 406256/460341 [00:01<00:00, 219344.39 examples/s]Generating train split:  96%|█████████▌| 440256/460341 [00:02<00:00, 218308.32 examples/s]Generating train split: 100%|██████████| 460341/460341 [00:02<00:00, 213619.48 examples/s]
+Generating test split:   0%|          | 0/24229 [00:00<?, ? examples/s]Generating test split:  83%|████████▎ | 20000/24229 [00:00<00:00, 191388.33 examples/s]Generating test split: 100%|██████████| 24229/24229 [00:00<00:00, 211230.40 examples/s]
+--------------------------------------------------------------------------------
+Warning: File /sfs/weka/scratch/jes9hd/lab03/nanochat-data/identity_conversations.jsonl does not exist
+HINT (Oct 21 2025)
+If you recently did a git pull and suddenly see this, it might be due to the new addition of identity conversations
+See this discussion for more details: https://github.com/karpathy/nanochat/discussions/139
+Quick fix: simply run the following command to download the file and you're done:
+curl -L -o /sfs/weka/scratch/jes9hd/lab03/nanochat-data/identity_conversations.jsonl https://karpathy-public.s3.us-west-2.amazonaws.com/identity_conversations.jsonl
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Warning: File /sfs/weka/scratch/jes9hd/lab03/nanochat-data/identity_conversations.jsonl does not exist
+HINT (Oct 21 2025)
+If you recently did a git pull and suddenly see this, it might be due to the new addition of identity conversations
+See this discussion for more details: https://github.com/karpathy/nanochat/discussions/139
+Quick fix: simply run the following command to download the file and you're done:
+curl -L -o /sfs/weka/scratch/jes9hd/lab03/nanochat-data/identity_conversations.jsonl https://karpathy-public.s3.us-west-2.amazonaws.com/identity_conversations.jsonl
+--------------------------------------------------------------------------------
+Generating test split:   0%|          | 0/14042 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 14042/14042 [00:00<00:00, 1556500.35 examples/s]
+Generating validation split:   0%|          | 0/1531 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 1531/1531 [00:00<00:00, 711600.11 examples/s]
+Generating dev split:   0%|          | 0/285 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 285/285 [00:00<00:00, 251870.34 examples/s]
+Generating auxiliary_train split:   0%|          | 0/99842 [00:00<?, ? examples/s]Generating auxiliary_train split:  71%|███████   | 71000/99842 [00:00<00:00, 696397.49 examples/s]Generating auxiliary_train split: 100%|██████████| 99842/99842 [00:00<00:00, 832166.26 examples/s]
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 1120790.74 examples/s]
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 761708.24 examples/s]
+W0617 15:09:45.865000 251054 .venv/lib/python3.10/site-packages/torch/_inductor/utils.py:1613] [0/0] Not enough SMs to use max_autotune_gemm mode
+Downloading https://raw.githubusercontent.com/dwyl/english-words/refs/heads/master/words_alpha.txt...
+Downloaded to /sfs/weka/scratch/jes9hd/lab03/nanochat-data/words_alpha.txt
+Training mixture: 1,069,759 rows (MMLU x3, GSM8K x4)
+Step 00000 | Validation bpb: 0.8136
+step 00001 (2.12%) | loss: 1.236450 | lrm: 1.00 | dt: 9683.34ms | tok/sec: 27,071 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00002 (4.12%) | loss: 1.915644 | lrm: 1.00 | dt: 1215.62ms | tok/sec: 215,645 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00003 (6.12%) | loss: 2.301702 | lrm: 1.00 | dt: 1215.65ms | tok/sec: 215,641 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00004 (8.12%) | loss: 2.453207 | lrm: 1.00 | dt: 1214.73ms | tok/sec: 215,804 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00005 (10.12%) | loss: 2.561806 | lrm: 1.00 | dt: 1214.45ms | tok/sec: 215,854 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00006 (12.12%) | loss: 2.570769 | lrm: 1.00 | dt: 1215.92ms | tok/sec: 215,592 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00007 (14.12%) | loss: 2.595535 | lrm: 1.00 | dt: 1213.84ms | tok/sec: 215,962 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00008 (16.12%) | loss: 2.603877 | lrm: 1.00 | dt: 1215.37ms | tok/sec: 215,690 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00009 (18.12%) | loss: 2.579952 | lrm: 1.00 | dt: 1214.10ms | tok/sec: 215,916 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00010 (20.12%) | loss: 2.560192 | lrm: 1.00 | dt: 1215.46ms | tok/sec: 215,675 | mfu: 0.00 | epoch: 1 | total time: 0.00m
+step 00011 (22.12%) | loss: 2.541304 | lrm: 1.00 | dt: 1215.94ms | tok/sec: 215,589 | mfu: 0.00 | epoch: 1 | total time: 0.02m
+step 00012 (24.12%) | loss: 2.511055 | lrm: 1.00 | dt: 1213.73ms | tok/sec: 215,982 | mfu: 0.00 | epoch: 1 | total time: 0.04m
+step 00013 (26.12%) | loss: 2.469405 | lrm: 1.00 | dt: 1216.29ms | tok/sec: 215,527 | mfu: 0.00 | epoch: 1 | total time: 0.06m
+step 00014 (28.12%) | loss: 2.463507 | lrm: 1.00 | dt: 1213.15ms | tok/sec: 216,085 | mfu: 0.00 | epoch: 1 | total time: 0.08m
+step 00015 (30.12%) | loss: 2.439423 | lrm: 1.00 | dt: 1215.56ms | tok/sec: 215,657 | mfu: 0.00 | epoch: 1 | total time: 0.10m
+step 00016 (32.12%) | loss: 2.406614 | lrm: 1.00 | dt: 1212.88ms | tok/sec: 216,132 | mfu: 0.00 | epoch: 1 | total time: 0.12m
+step 00017 (34.12%) | loss: 2.384203 | lrm: 1.00 | dt: 1215.23ms | tok/sec: 215,715 | mfu: 0.00 | epoch: 1 | total time: 0.14m
+step 00018 (36.12%) | loss: 2.349764 | lrm: 1.00 | dt: 1215.73ms | tok/sec: 215,627 | mfu: 0.00 | epoch: 1 | total time: 0.16m
+step 00019 (38.12%) | loss: 2.337381 | lrm: 1.00 | dt: 1214.51ms | tok/sec: 215,842 | mfu: 0.00 | epoch: 1 | total time: 0.18m
+step 00020 (40.12%) | loss: 2.300342 | lrm: 1.00 | dt: 1215.35ms | tok/sec: 215,693 | mfu: 0.00 | epoch: 1 | total time: 0.20m
+step 00021 (42.12%) | loss: 2.296637 | lrm: 1.00 | dt: 1215.63ms | tok/sec: 215,644 | mfu: 0.00 | epoch: 1 | total time: 0.22m
+step 00022 (44.12%) | loss: 2.266904 | lrm: 1.00 | dt: 1214.63ms | tok/sec: 215,822 | mfu: 0.00 | epoch: 1 | total time: 0.24m
+step 00023 (46.12%) | loss: 2.250648 | lrm: 1.00 | dt: 1214.99ms | tok/sec: 215,758 | mfu: 0.00 | epoch: 1 | total time: 0.26m
+step 00024 (48.12%) | loss: 2.252091 | lrm: 1.00 | dt: 1215.08ms | tok/sec: 215,742 | mfu: 0.00 | epoch: 1 | total time: 0.28m
+step 00025 (50.12%) | loss: 2.218281 | lrm: 1.00 | dt: 1215.23ms | tok/sec: 215,715 | mfu: 0.00 | epoch: 1 | total time: 0.30m
+step 00026 (52.12%) | loss: 2.212741 | lrm: 0.96 | dt: 1214.41ms | tok/sec: 215,860 | mfu: 0.00 | epoch: 1 | total time: 0.32m
+step 00027 (54.12%) | loss: 2.166944 | lrm: 0.92 | dt: 1215.72ms | tok/sec: 215,628 | mfu: 0.00 | epoch: 1 | total time: 0.34m
+step 00028 (56.12%) | loss: 2.137732 | lrm: 0.88 | dt: 1214.22ms | tok/sec: 215,895 | mfu: 0.00 | epoch: 1 | total time: 0.36m
+step 00029 (58.13%) | loss: 2.130346 | lrm: 0.84 | dt: 1215.54ms | tok/sec: 215,661 | mfu: 0.00 | epoch: 1 | total time: 0.38m
+step 00030 (60.12%) | loss: 2.111992 | lrm: 0.80 | dt: 1214.38ms | tok/sec: 215,866 | mfu: 0.00 | epoch: 1 | total time: 0.40m
+step 00031 (62.12%) | loss: 2.119177 | lrm: 0.76 | dt: 1215.70ms | tok/sec: 215,631 | mfu: 0.00 | epoch: 1 | total time: 0.43m
+step 00032 (64.12%) | loss: 2.131593 | lrm: 0.72 | dt: 1214.63ms | tok/sec: 215,822 | mfu: 0.00 | epoch: 1 | total time: 0.45m
+step 00033 (66.12%) | loss: 2.098829 | lrm: 0.68 | dt: 1214.90ms | tok/sec: 215,773 | mfu: 0.00 | epoch: 1 | total time: 0.47m
+step 00034 (68.12%) | loss: 2.110336 | lrm: 0.64 | dt: 1213.85ms | tok/sec: 215,960 | mfu: 0.00 | epoch: 1 | total time: 0.49m
+step 00035 (70.12%) | loss: 2.108895 | lrm: 0.60 | dt: 1215.03ms | tok/sec: 215,751 | mfu: 0.00 | epoch: 1 | total time: 0.51m
+step 00036 (72.12%) | loss: 2.064540 | lrm: 0.56 | dt: 1216.11ms | tok/sec: 215,559 | mfu: 0.00 | epoch: 1 | total time: 0.53m
+step 00037 (74.12%) | loss: 2.054342 | lrm: 0.52 | dt: 1213.94ms | tok/sec: 215,944 | mfu: 0.00 | epoch: 1 | total time: 0.55m
+step 00038 (76.12%) | loss: 2.028675 | lrm: 0.48 | dt: 1215.59ms | tok/sec: 215,651 | mfu: 0.00 | epoch: 1 | total time: 0.57m
+step 00039 (78.12%) | loss: 1.995539 | lrm: 0.44 | dt: 1214.66ms | tok/sec: 215,816 | mfu: 0.00 | epoch: 1 | total time: 0.59m
+step 00040 (80.12%) | loss: 1.965418 | lrm: 0.40 | dt: 1215.98ms | tok/sec: 215,581 | mfu: 0.00 | epoch: 1 | total time: 0.61m
+step 00041 (82.12%) | loss: 1.954300 | lrm: 0.36 | dt: 1213.92ms | tok/sec: 215,948 | mfu: 0.00 | epoch: 1 | total time: 0.63m
+step 00042 (84.12%) | loss: 1.924912 | lrm: 0.32 | dt: 1215.25ms | tok/sec: 215,712 | mfu: 0.00 | epoch: 1 | total time: 0.65m
+step 00043 (86.12%) | loss: 1.902646 | lrm: 0.28 | dt: 1214.20ms | tok/sec: 215,897 | mfu: 0.00 | epoch: 1 | total time: 0.67m
+step 00044 (88.12%) | loss: 1.896971 | lrm: 0.24 | dt: 1215.86ms | tok/sec: 215,603 | mfu: 0.00 | epoch: 1 | total time: 0.69m
+step 00045 (90.12%) | loss: 1.905025 | lrm: 0.20 | dt: 1214.35ms | tok/sec: 215,871 | mfu: 0.00 | epoch: 1 | total time: 0.71m
+step 00046 (92.12%) | loss: 1.910956 | lrm: 0.16 | dt: 1213.73ms | tok/sec: 215,982 | mfu: 0.00 | epoch: 1 | total time: 0.73m
+step 00047 (94.12%) | loss: 1.897294 | lrm: 0.12 | dt: 1214.26ms | tok/sec: 215,888 | mfu: 0.00 | epoch: 1 | total time: 0.75m
+step 00048 (96.12%) | loss: 1.938172 | lrm: 0.08 | dt: 1214.18ms | tok/sec: 215,902 | mfu: 0.00 | epoch: 1 | total time: 0.77m
+step 00049 (98.12%) | loss: 1.912541 | lrm: 0.04 | dt: 1213.95ms | tok/sec: 215,943 | mfu: 0.00 | epoch: 1 | total time: 0.79m
+step 00050 (100.12%) | loss: 1.908923 | lrm: -0.00 | dt: 1214.60ms | tok/sec: 215,827 | mfu: 0.00 | epoch: 1 | total time: 0.81m
+Step 00050 | Validation bpb: 0.6975
+Generating train split:   0%|          | 0/2251 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 2251/2251 [00:00<00:00, 645211.39 examples/s]
+Generating test split:   0%|          | 0/2376 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 2376/2376 [00:00<00:00, 1090096.95 examples/s]
+Generating validation split:   0%|          | 0/570 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 570/570 [00:00<00:00, 383317.83 examples/s]
+Final: 589/2376 (24.79%)
+  ARC-Easy: 24.79%
+Generating train split:   0%|          | 0/1119 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 1119/1119 [00:00<00:00, 439706.41 examples/s]
+Generating test split:   0%|          | 0/1172 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1172/1172 [00:00<00:00, 415495.25 examples/s]
+Generating validation split:   0%|          | 0/299 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 299/299 [00:00<00:00, 252995.14 examples/s]
+Final: 317/1172 (27.05%)
+  ARC-Challenge: 27.05%
+Final: 3478/14042 (24.77%)
+  MMLU: 24.77%
+[KRank 0 | 0/1 (0.00%)[KRank 0 | 0/2 (0.00%)[KRank 0 | 0/3 (0.00%)[KRank 0 | 0/4 (0.00%)[KRank 0 | 0/5 (0.00%)[KRank 0 | 0/6 (0.00%)[KRank 0 | 0/7 (0.00%)[KRank 0 | 0/8 (0.00%)[KRank 0 | 0/9 (0.00%)[KRank 0 | 0/10 (0.00%)[KRank 0 | 0/11 (0.00%)[KRank 0 | 0/12 (0.00%)[KRank 0 | 0/13 (0.00%)[KRank 0 | 0/14 (0.00%)[KRank 0 | 0/15 (0.00%)[KRank 0 | 0/16 (0.00%)[KRank 0 | 0/17 (0.00%)[KRank 0 | 0/18 (0.00%)[KRank 0 | 0/19 (0.00%)[KRank 0 | 0/20 (0.00%)[KRank 0 | 0/21 (0.00%)[KRank 0 | 0/22 (0.00%)[KRank 0 | 0/23 (0.00%)[KRank 0 | 0/24 (0.00%)
+==================================================
+Final: 0/24 (0.00%)
+  GSM8K: 0.00%
+Generating test split:   0%|          | 0/164 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 164/164 [00:00<00:00, 76693.71 examples/s]
+[KRank 0 | 0/1 (0.00%)[KRank 0 | 0/2 (0.00%)[KRank 0 | 0/3 (0.00%)[KRank 0 | 0/4 (0.00%)[KRank 0 | 0/5 (0.00%)[KRank 0 | 0/6 (0.00%)[KRank 0 | 0/7 (0.00%)[KRank 0 | 0/8 (0.00%)[KRank 0 | 0/9 (0.00%)[KRank 0 | 0/10 (0.00%)[KRank 0 | 0/11 (0.00%)[KRank 0 | 0/12 (0.00%)[KRank 0 | 0/13 (0.00%)[KRank 0 | 0/14 (0.00%)[KRank 0 | 0/15 (0.00%)[KRank 0 | 0/16 (0.00%)[KRank 0 | 0/17 (0.00%)[KRank 0 | 0/18 (0.00%)[KRank 0 | 0/19 (0.00%)[KRank 0 | 0/20 (0.00%)[KRank 0 | 0/21 (0.00%)[KRank 0 | 0/22 (0.00%)[KRank 0 | 0/23 (0.00%)[KRank 0 | 0/24 (0.00%)
+==================================================
+Final: 0/24 (0.00%)
+  HumanEval: 0.00%
+[KRank 0 | 1/1 (100.00%)[KRank 0 | 2/2 (100.00%)[KRank 0 | 2/3 (66.67%)[KRank 0 | 3/4 (75.00%)[KRank 0 | 3/5 (60.00%)[KRank 0 | 4/6 (66.67%)[KRank 0 | 4/7 (57.14%)[KRank 0 | 4/8 (50.00%)[KRank 0 | 5/9 (55.56%)[KRank 0 | 6/10 (60.00%)[KRank 0 | 6/11 (54.55%)[KRank 0 | 6/12 (50.00%)[KRank 0 | 6/13 (46.15%)[KRank 0 | 6/14 (42.86%)[KRank 0 | 7/15 (46.67%)[KRank 0 | 7/16 (43.75%)[KRank 0 | 8/17 (47.06%)[KRank 0 | 9/18 (50.00%)[KRank 0 | 10/19 (52.63%)[KRank 0 | 10/20 (50.00%)[KRank 0 | 11/21 (52.38%)[KRank 0 | 11/22 (50.00%)[KRank 0 | 11/23 (47.83%)[KRank 0 | 12/24 (50.00%)2026-06-17 15:13:13,361 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /sfs/weka/scratch/jes9hd/lab03/nanochat-data/chatsft_checkpoints/d6/model_000050.pt
+2026-06-17 15:13:13,364 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /sfs/weka/scratch/jes9hd/lab03/nanochat-data/chatsft_checkpoints/d6/meta_000050.json
+2026-06-17 15:13:13,408 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved optimizer state to: /sfs/weka/scratch/jes9hd/lab03/nanochat-data/chatsft_checkpoints/d6/optim_000050_rank0.pt
+
+==================================================
+Final: 12/24 (50.00%)
+  SpellingBee: 50.00%
+Step 00050 | ChatCORE: 0.0869 | ChatCORE_cat: 0.0071
+Peak memory usage: 1965.00MiB
+Total training time: 0.81m
+Minimum validation bpb: 0.6975

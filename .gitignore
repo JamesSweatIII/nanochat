@@ -11,3 +11,8 @@ eval_bundle/
 # Local setup
 CLAUDE.md
 wandb/
+nanochat-data/
+*.parquet
+*.pt
+*.pth
+*.ckpt
